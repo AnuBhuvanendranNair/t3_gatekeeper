@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:t3_gatekeeper/Resources/Private/Language/locallang_db.xlf" date="2026-10-22T00:00:00Z" product-name="t3_gatekeeper">
+        <header/>
+        <body>
+            <trans-unit id="tx_t3gatekeeper_policy">
+                <source>Gatekeeper policy</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.title">
+                <source>Title</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.scope">
+                <source>Scope</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.scope.tree">
+                <source>This page and descendants</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.scope.page">
+                <source>This page only</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.configuration">
+                <source>Configuration</source>
+            </trans-unit>
+            <trans-unit id="tx_t3gatekeeper_policy.configuration.description">
+                <source>Policy settings as JSON (read only). Change them in the Gatekeeper module or with the gatekeeper:import command.</source>
+            </trans-unit>
+            <trans-unit id="error.pageDenied">
+                <source>Content type "%1$s" is not allowed on page %3$d (Gatekeeper policy).</source>
+            </trans-unit>
+            <trans-unit id="error.columnDenied">
+                <source>Content type "%s" is not allowed in column %d on page %d (Gatekeeper policy).</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,2 @@
+# cat=basic; type=boolean; label=Enforce policies on CLI:Policies also block content types in CLI runs (scheduler tasks, imports, deployment commands). Switch off to let CLI runs create and move any content type.
+enforceOnCli = 1

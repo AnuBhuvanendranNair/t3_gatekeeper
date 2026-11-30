@@ -1,0 +1,161 @@
+/* Selected tri-state button: Inherit neutral, Allow green, Deny red */
+.btn-check:checked + .btn.ag-state-inherit {
+    font-weight: 600;
+}
+.btn-check:checked + .btn.ag-state-allow {
+    background-color: #2f7d32;
+    border-color: #2f7d32;
+    color: #fff;
+}
+.btn-check:checked + .btn.ag-state-deny {
+    background-color: #c62828;
+    border-color: #c62828;
+    color: #fff;
+}
+
+/* Backend layout grid like in the page module */
+.ag-layout-grid {
+    display: grid;
+    gap: 8px;
+    grid-auto-flow: row dense;
+}
+.ag-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.ag-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ag-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ag-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ag-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.ag-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.ag-cols-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.ag-cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+.ag-cols-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.ag-cols-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+.ag-cols-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+.ag-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.ag-colspan-2 { grid-column: span 2; }
+.ag-colspan-3 { grid-column: span 3; }
+.ag-colspan-4 { grid-column: span 4; }
+.ag-colspan-5 { grid-column: span 5; }
+.ag-colspan-6 { grid-column: span 6; }
+.ag-colspan-7 { grid-column: span 7; }
+.ag-colspan-8 { grid-column: span 8; }
+.ag-colspan-9 { grid-column: span 9; }
+.ag-colspan-10 { grid-column: span 10; }
+.ag-colspan-11 { grid-column: span 11; }
+.ag-colspan-12 { grid-column: span 12; }
+.ag-rowspan-2 { grid-row: span 2; }
+.ag-rowspan-3 { grid-row: span 3; }
+.ag-rowspan-4 { grid-row: span 4; }
+.ag-rowspan-5 { grid-row: span 5; }
+.ag-rowspan-6 { grid-row: span 6; }
+
+.ag-layout-cell {
+    border: 1px solid var(--typo3-component-border-color, rgba(128, 128, 128, .4));
+    border-radius: 6px;
+    padding: 10px;
+    min-width: 0;
+}
+.ag-layout-cell-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+.ag-layout-cell-empty {
+    opacity: .6;
+    font-style: italic;
+}
+.ag-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Group summary chips (core badge colors), state also shown by icon */
+.ag-tags .badge {
+    border: 0;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1.4;
+    padding: 6px 12px;
+}
+.ag-tags .badge:disabled {
+    cursor: default;
+}
+
+/* Field cards: required fields striped, hidden fields grayed out (stronger again on hover/focus) */
+.ag-field {
+    transition: opacity .15s, filter .15s;
+}
+.ag-field-required {
+    cursor: help;
+    background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(128, 128, 128, .18) 0,
+        rgba(128, 128, 128, .18) 6px,
+        transparent 6px,
+        transparent 12px
+    );
+}
+.ag-field-required:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+.ag-field:has(.form-check-input[role="switch"]:not(:checked)) {
+    opacity: .5;
+    filter: grayscale(1);
+}
+.ag-field:has(.form-check-input[role="switch"]:not(:checked)):hover,
+.ag-field:has(.form-check-input[role="switch"]:not(:checked)):focus-within {
+    opacity: .8;
+    filter: none;
+}
+
+/* Page view: fields whose effective state is hidden */
+.ag-field-hidden {
+    opacity: .6;
+}
+.ag-field-hidden:hover,
+.ag-field-hidden:focus-within {
+    opacity: 1;
+}
+
+/* Layout navigation: backend layouts and containers as collapsible groups */
+.ag-nav-group {
+    margin-top: .5rem;
+}
+.ag-nav-group > summary {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .5rem .75rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    border-radius: var(--typo3-component-border-radius, .25rem);
+}
+.ag-nav-group > summary::-webkit-details-marker {
+    display: none;
+}
+.ag-nav-group > summary::before {
+    content: '';
+    width: .45em;
+    height: .45em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform .15s ease-in-out;
+}
+.ag-nav-group[open] > summary::before {
+    transform: rotate(45deg);
+}
+.ag-nav-group > summary:hover {
+    background-color: rgba(0, 0, 0, .05);
+}
+.ag-nav-group-items {
+    display: flex;
+    flex-direction: column;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-left: .75rem;
+}

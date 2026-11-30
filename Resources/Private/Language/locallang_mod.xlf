@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:t3_gatekeeper/Resources/Private/Language/locallang_mod.xlf" date="2026-10-22T00:00:00Z" product-name="t3_gatekeeper">
+        <header/>
+        <body>
+            <trans-unit id="mlang_tabs_tab"><source>Gatekeeper</source></trans-unit>
+            <trans-unit id="mlang_labels_tablabel"><source>Editor policies</source></trans-unit>
+            <trans-unit id="mlang_labels_tabdescr"><source>Control which content types and fields editors can use in a page tree.</source></trans-unit>
+
+            <trans-unit id="view.label"><source>View</source></trans-unit>
+            <trans-unit id="view.site"><source>Site-wide</source></trans-unit>
+            <trans-unit id="view.page"><source>Page</source></trans-unit>
+            <trans-unit id="site.label"><source>Site</source></trans-unit>
+            <trans-unit id="site.title"><source>Site-wide settings</source></trans-unit>
+            <trans-unit id="site.description"><source>Defaults for the whole site, stored on the site root page. Page policies can override them further down the page tree.</source></trans-unit>
+            <trans-unit id="site.none"><source>No site found. Create a site configuration or select a page in the page tree.</source></trans-unit>
+            <trans-unit id="site.tab.layouts"><source>Backend layouts &amp; content types</source></trans-unit>
+            <trans-unit id="site.tab.pages"><source>Page fields (pages)</source></trans-unit>
+            <trans-unit id="site.tab.tt_content"><source>Content fields (tt_content)</source></trans-unit>
+            <trans-unit id="site.allContentTypes"><source>All content types</source></trans-unit>
+            <trans-unit id="site.enabled"><source>Enabled on site</source></trans-unit>
+            <trans-unit id="site.columns"><source>columns</source></trans-unit>
+            <trans-unit id="site.columns.info"><source>Column rules apply to the new content element wizard, the content type field in the editing form, and to creating, moving and copying content elements. Existing content is not changed.</source></trans-unit>
+            <trans-unit id="group.unnamed"><source>Wizard group without name</source></trans-unit>
+            <trans-unit id="group.notInWizard"><source>Not in the content wizard</source></trans-unit>
+            <trans-unit id="site.tags.help"><source>Each column shows its content type groups: green = all allowed, red = all denied, orange = mixed. Click a group to change its content types. Changes are stored with "Save policy".</source></trans-unit>
+            <trans-unit id="site.tags.apply"><source>Apply</source></trans-unit>
+            <trans-unit id="site.tags.cancel"><source>Cancel</source></trans-unit>
+            <trans-unit id="site.tags.deniedList"><source>Denied: %s</source></trans-unit>
+            <trans-unit id="site.tags.noneDenied"><source>All allowed</source></trans-unit>
+            <trans-unit id="site.tags.modalHelp"><source>Click a content type to allow (green) or deny (red) it. Grey content types are disabled site-wide or not allowed in this column by the backend layout (hover for the reason).</source></trans-unit>
+            <trans-unit id="site.tags.allowAll"><source>Allow all</source></trans-unit>
+            <trans-unit id="site.tags.denyAll"><source>Deny all</source></trans-unit>
+            <trans-unit id="site.tags.locked"><source>disabled site-wide</source></trans-unit>
+            <trans-unit id="site.required"><source>Required</source></trans-unit>
+            <trans-unit id="site.required.tooltip"><source>Required field: always shown in the form and cannot be hidden.</source></trans-unit>
+            <trans-unit id="site.fields.showAll"><source>Show all</source></trans-unit>
+            <trans-unit id="site.fields.hideAll"><source>Hide all</source></trans-unit>
+            <trans-unit id="site.fields.other"><source>Other fields</source></trans-unit>
+            <trans-unit id="source.site"><source>Site-wide</source></trans-unit>
+            <trans-unit id="noPage"><source>Select a page in the page tree to edit its policy.</source></trans-unit>
+            <trans-unit id="policy.own"><source>Own policy on this page</source></trans-unit>
+            <trans-unit id="policy.none"><source>No own policy. Settings are inherited; saving creates a policy on this page.</source></trans-unit>
+            <trans-unit id="notSecurity"><source>Policies simplify the editing interface. Access rights stay with TYPO3 permissions.</source></trans-unit>
+            <trans-unit id="policyHidden"><source>The policy of this page is disabled (hidden) and does not apply. Saving updates it, enable it again in the List module.</source></trans-unit>
+            <trans-unit id="title"><source>Policy title</source></trans-unit>
+            <trans-unit id="scope"><source>Scope</source></trans-unit>
+            <trans-unit id="scope.tree"><source>This page and descendants</source></trans-unit>
+            <trans-unit id="scope.page"><source>This page only</source></trans-unit>
+            <trans-unit id="tab.contentTypes"><source>Content Elements</source></trans-unit>
+            <trans-unit id="tab.fields"><source>Fields</source></trans-unit>
+            <trans-unit id="col.contentType"><source>Content type</source></trans-unit>
+            <trans-unit id="col.field"><source>Field</source></trans-unit>
+            <trans-unit id="col.identifier"><source>Identifier</source></trans-unit>
+            <trans-unit id="col.setting"><source>This page</source></trans-unit>
+            <trans-unit id="col.effective"><source>Effective</source></trans-unit>
+            <trans-unit id="col.source"><source>Source</source></trans-unit>
+            <trans-unit id="state.inherit"><source>Inherit</source></trans-unit>
+            <trans-unit id="state.allow"><source>Allow</source></trans-unit>
+            <trans-unit id="state.deny"><source>Deny</source></trans-unit>
+            <trans-unit id="state.show"><source>Show</source></trans-unit>
+            <trans-unit id="state.hide"><source>Hide</source></trans-unit>
+            <trans-unit id="effective.allowed"><source>Allowed</source></trans-unit>
+            <trans-unit id="effective.denied"><source>Denied</source></trans-unit>
+            <trans-unit id="effective.visible"><source>Visible</source></trans-unit>
+            <trans-unit id="effective.hidden"><source>Hidden</source></trans-unit>
+            <trans-unit id="source.thisPage"><source>This page</source></trans-unit>
+            <trans-unit id="source.inherited"><source>Inherited from "%s" (%d)</source></trans-unit>
+            <trans-unit id="source.project"><source>Project PageTSconfig</source></trans-unit>
+            <trans-unit id="groups.contentType"><source>Group access lists: allowed for %s</source></trans-unit>
+            <trans-unit id="groups.field"><source>Group access lists (exclude field): editable for %s</source></trans-unit>
+            <trans-unit id="groups.none"><source>no group</source></trans-unit>
+            <trans-unit id="source.restrictedBy"><source>Restricted outside Gatekeeper by this source</source></trans-unit>
+            <trans-unit id="source.ts.extension"><source>Extension "%s" (page.tsconfig)</source></trans-unit>
+            <trans-unit id="source.ts.defaultPageTSconfig"><source>$GLOBALS['TYPO3_CONF_VARS']['BE']['defaultPageTSconfig']</source></trans-unit>
+            <trans-unit id="source.ts.siteSet"><source>Site set "%s"</source></trans-unit>
+            <trans-unit id="source.ts.site"><source>Site "%s" (page.tsconfig)</source></trans-unit>
+            <trans-unit id="source.ts.page"><source>Page TSconfig of "%s" (%d)</source></trans-unit>
+            <trans-unit id="source.ts.pageInclude"><source>TSconfig include of "%s" (%d): %s</source></trans-unit>
+            <trans-unit id="source.ts.user"><source>User TSconfig (page.)</source></trans-unit>
+            <trans-unit id="source.ts.other"><source>PageTSconfig: %s</source></trans-unit>
+            <trans-unit id="source.default"><source>TYPO3 default</source></trans-unit>
+            <trans-unit id="site.status.title"><source>Site-wide policy (site root page %d):</source></trans-unit>
+            <trans-unit id="site.status.saved"><source>Saved</source></trans-unit>
+            <trans-unit id="site.status.summary"><source>%d content types, %d fields, %d column rules · last changed %s</source></trans-unit>
+            <trans-unit id="site.status.none"><source>Not saved</source></trans-unit>
+            <trans-unit id="site.status.noneHelp"><source>No restrictions on site level; saving creates the policy on the site root page.</source></trans-unit>
+            <trans-unit id="site.overrides.title"><source>Pages below the site root with own policies</source></trans-unit>
+            <trans-unit id="site.overrides.none"><source>No page below the site root has its own policy. The site-wide settings shown here are the policy of the site root page itself and are not counted.</source></trans-unit>
+            <trans-unit id="site.overrides.help"><source>These pages override the site-wide settings for themselves and, with scope "page and descendants", for their subpages.</source></trans-unit>
+            <trans-unit id="col.page"><source>Page</source></trans-unit>
+            <trans-unit id="col.scope"><source>Scope</source></trans-unit>
+            <trans-unit id="col.columnRules"><source>Column rules</source></trans-unit>
+            <trans-unit id="site.overrides.open"><source>Open page view</source></trans-unit>
+            <trans-unit id="tab.preview"><source>Generated PageTSconfig</source></trans-unit>
+            <trans-unit id="preview.help"><source>Block "pagesTsConfig-t3_gatekeeper" that Gatekeeper adds at runtime to the PageTSconfig of this page, based on the saved policies (unsaved changes are not included). It is loaded after site and page TSconfig and before user TSconfig. Column rules and content type denies are also enforced directly in the wizard, the editing form and DataHandler; hidden fields in the editing form.</source></trans-unit>
+            <trans-unit id="preview.empty"><source>No PageTSconfig output: no content type or field is denied for this page. Column rules are never part of PageTSconfig; they are enforced directly.</source></trans-unit>
+            <trans-unit id="tab.columns"><source>Backend layout columns</source></trans-unit>
+            <trans-unit id="page.columns.help"><source>Column rules for this page and, with scope "page and descendants", its subpages. Each column shows its content type groups by effective state: green = all allowed, red = all denied, orange = mixed, ● = this page has own rules. Click a group to change it. Changes are stored with "Save policy".</source></trans-unit>
+            <trans-unit id="page.columns.noLayout"><source>The backend layout of this page is unknown, so no column rules can be set.</source></trans-unit>
+            <trans-unit id="page.columns.modalHelp"><source>Click a content type to switch between Inherit (outlined, shows the inherited state), Allow (green) and Deny (red). Grey content types are denied for the whole page or not allowed in this column by the backend layout (hover for the reason); a column cannot allow them.</source></trans-unit>
+            <trans-unit id="page.allContentTypes.hint"><source>for the whole page</source></trans-unit>
+            <trans-unit id="page.allContentTypes.help"><source>Applies to the whole page (and its subpages with scope "page and descendants") in every column and container, in the List module and in columns added later. A content type denied here is locked in the column grids.</source></trans-unit>
+            <trans-unit id="nav.group.layouts"><source>Backend layouts</source></trans-unit>
+            <trans-unit id="nav.group.containers"><source>Containers</source></trans-unit>
+            <trans-unit id="page.layout.ofPage"><source>backend layout of this page</source></trans-unit>
+            <trans-unit id="page.layout.container"><source>applies inside this container</source></trans-unit>
+            <trans-unit id="page.fields.inheritAll"><source>Inherit all</source></trans-unit>
+            <trans-unit id="page.columns.container"><source>Container:</source></trans-unit>
+            <trans-unit id="page.columns.inheritAll"><source>Inherit all</source></trans-unit>
+            <trans-unit id="page.columns.inherited"><source>inherited: %s</source></trans-unit>
+            <trans-unit id="page.columns.ownRules"><source>Own rules on this page</source></trans-unit>
+            <trans-unit id="page.columns.locked"><source>denied for this page</source></trans-unit>
+            <trans-unit id="column.layoutLocked"><source>not allowed in this column by the backend layout (allowedContentTypes)</source></trans-unit>
+            <trans-unit id="save"><source>Save policy</source></trans-unit>
+            <trans-unit id="reset"><source>Reset to inherited</source></trans-unit>
+            <trans-unit id="workspaceWarning"><source>Policies can only be changed in the live workspace.</source></trans-unit>
+            <trans-unit id="saved"><source>Policy saved.</source></trans-unit>
+            <trans-unit id="resetDone"><source>Own policy removed. Settings are inherited again.</source></trans-unit>
+            <trans-unit id="error"><source>The policy could not be saved.</source></trans-unit>
+        </body>
+    </file>
+</xliff>

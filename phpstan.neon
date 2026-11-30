@@ -1,0 +1,9 @@
+# Static analysis against TYPO3 13.4 and 14.3. Version guards (method_exists, optional arguments) are always true
+# on one version and needed on the other, so their ignores are allowed to be unmatched.
+parameters:
+  level: 5
+  paths:
+    - Classes
+    - Configuration
+    - ext_localconf.php
+  reportUnmatchedIgnoredErrors: false
