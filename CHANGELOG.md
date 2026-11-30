@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 - 2026-11-30
 
 ### Added
 - TYPO3 v14.3 compatibility (TYPO3 13.4 stays supported).
